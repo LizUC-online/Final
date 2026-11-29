@@ -283,7 +283,9 @@ form {
   text-align: left;
   padding: 0.5rem;
 }
-
+.os-page {
+  min-height:200px;
+}/*prevents footer from being huge */
 iframe {
   max-width: 100%;
   padding: 1rem;
@@ -294,21 +296,21 @@ img {
   max-width: 100%;
   height: auto;
 }
-
 /* keep images inside container element */
 footer a,
 footer small {
   text-decoration: none;
   /* get rid of dash next to icons */
   color: white;
-  margin: 0.4rem;
-  padding: 0.4rem;
+  margin: 0.2rem;
+  padding: 0.1rem;
 }
 
 .socials {
   font-size: 150%;
   display: flex;
   justify-content: center;
+  align-items:baseline;
 }
 
 small {
