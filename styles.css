@@ -82,6 +82,7 @@ nav a:hover {
   font-weight: bold;
   padding: 0.9rem 1.5rem;
   border-radius: 0.75rem;
+  margin:0.5rem 0.5rem;
 }
 
 /* hero button on index.html, and order again button on order-submitted.html */
@@ -121,10 +122,11 @@ nav a:hover {
   float: right;
   width: 300px;
 }
-
 /* image of merry mocha drink on hero image */
+.feature-photo {
+  width:300px;
+}/*photo of 3 coffee drinks on index.html page */
 main {
-  background-color: rgb(255, 255, 255);
   background-color: #e8ebed;
   text-align: center;
   padding: 1rem 6rem;
@@ -318,7 +320,7 @@ small {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.7)),
     url("images/coffee_bkg.jpg");
-  min-height: 30vh;
+  height:100px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -350,11 +352,11 @@ small {
   }
 
   .column {
-    padding: 0.4rem;
+    padding: 0.5rem;
   }
 
   header {
-    height: 22vh;
+    height: auto;
     /*make header smaller */
   }
 
@@ -362,6 +364,7 @@ small {
     flex-direction: column;
     grid-gap: 0;
     text-align: center;
+    font-size:70%;
   }
 
   header img {
@@ -415,7 +418,7 @@ small {
 
   /** code for phone sizing etc **/
   header img {
-    width: 200px;
+    width: 100px;
   }
   .hero {
     padding: 1.5rem;
@@ -428,7 +431,9 @@ small {
   .hero-content p {
     font-size: 1rem;
   }
-
+  .coffee-image {
+    height:50px;
+  }
   .card-grid {
     grid-template-columns: 1fr;
   }
