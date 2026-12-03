@@ -21,9 +21,8 @@ header {
 header img {
   display: block;
   width: 150px;
-}
+}/* header image logo */
 
-/* header image logo */
 nav ul {
   list-style: none;
   display: flex;
@@ -33,13 +32,11 @@ nav ul {
 nav a {
   text-decoration: none;
   color: black;
-  /*font-weight:bold*/
 }
 
 nav a:hover {
   color: #0f6513;
-}
-
+}/* styles for navigation */
 
 /* header hero image */
 .hero {
@@ -60,7 +57,6 @@ nav a:hover {
 .hero-content {
   text-align: center;
   color: white;
-  /* max-width: 600px;*/
 }
 
 .hero-content h2 {
@@ -84,59 +80,65 @@ nav a:hover {
   border-radius: 0.75rem;
   margin:0.5rem 0.5rem;
 }
-
 /* hero button on index.html, and order again button on order-submitted.html */
+
 .hero-button:hover {
   background-color: #0f6513;
-}
+}/*hero button on index.html */
 
-/*hero button on index.html */
 .nav-order-btn {
   display: inline;
-  /* removing inline-block makes it appear centered with other nav links, but to make it responsive change it to inline-block 920pixels breaks*/
+  /* removing inline-block makes it appear centered with other nav links, but to make it responsive change it to inline-block*/
   background-color: #fe0303;
   color: white;
   font-weight: bold;
   padding: 0.5rem 0.5rem;
   border-radius: 0.5rem;
-}
+}/* cta button in nav */
 
-/* cta button in nav */
 .nav-order-btn:hover {
   background-color: #b60404;
   color: #f8fafc;
-}
+}/* cta button in nav */
 
-/* cta button in nav */
 .order-again-btn {
   background-color: #0f6513;
-}
+}/* changes the color of the order again button, but retains the other styles/padding etc */
 
-/* changes the color of the order again button, but retains the other styles/padding etc */
 .order-again-btn:hover {
   background-color: #023d05;
-}
+}/* button on order submitted page, uses same style as hero button except different button color */
 
-/* button on order submitted page, uses same style as hero button except different button color */
 .mm-header {
   float: right;
   width: 300px;
-}
-/* image of merry mocha drink on hero image */
+}/* image of merry mocha drink on hero image */
+
 .feature-photo {
   width:300px;
 }/*photo of 3 coffee drinks on index.html page */
+
 main {
   background-color: #e8ebed;
   text-align: center;
   padding: 1rem 6rem;
 }
 
+main h2 {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 1.5rem;
+  color: black;
+  padding: 0.5rem;
+}
+
+main p {
+  margin-bottom: 0;
+}
+
 section {
   border-radius: 0.5rem;
 }
 
-/* this is a generic class affecting every column on the page*/
 .column {
   background-color: #f8fafc;
   border: 1px solid rgb(205, 209, 213);
@@ -145,7 +147,6 @@ section {
   box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.5);
 }
 
-/* put sections inside this container for a 2-column layout */
 .container-2col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -161,48 +162,35 @@ section {
   font-family: "Charis SIL", serif;
   text-align: left;
   padding-top: 0.5rem;
-}
+}/* styles for coffee awards box on index.html */
 
 .ribbon i {
   font-size: 1.5rem;
   color: rgb(245, 155, 0);
-}
+}/* styles for ribbon icon on coffee awards*/
 
-/* styles for ribbon icon */
 .about-box p {
   text-align: left;
   font-family: "Charis SIL", serif;
-}
+}/* styles for about-box on index.html */
 
 .text-style-1 {
   font-family: "Charis SIL", serif;
   text-align: left;
   font-size: 120%;
-}
+}/* generic style to apply to different parts of the site */
 
 .text-style-1 i {
   color: rgb(245, 155, 0);
   text-shadow: 0px 1px 3px rgb(37, 37, 37);
-  /* shadow to make stars pop*/
-}
-
-/* change stars color */
-main h2 {
-  font-family: "Google Sans Flex", sans-serif;
-  font-size: 1.5rem;
-  color: black;
-  padding: 0.5rem;
-}
-
-main p {
-  margin-bottom: 0;
-}
+  /* shadow to make stars pop in reviews*/
+}/* only applies to stars */
 
 .card-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1.5rem;
-}
+}/* card grid on reviews.html */
 
 .card {
   background-color: #f8fafc;
@@ -213,15 +201,14 @@ main p {
   /* keeps the cards consistent in height */
   display: flex;
   flex-direction: column;
-}
+}/* cards on reviews.html */
 
 .rev-box {
   text-align: left;
   padding: 1rem;
   margin-bottom: 1rem;
-}
+}/* styles for review box on index.html */
 
-/* styles for review boxes */
 .review_person {
   float: left;
   width: 30px;
@@ -229,28 +216,26 @@ main p {
   border-radius: 100%;
   border: 2px solid lightgray;
   margin-right: 10px;
-}
+}/* styles for reviews profile photos, on index.html and reviews.html */
 
-/* profile images of review people */
 div.menu-item {
   text-align: center;
   margin: 1rem;
   padding: 1rem 1rem;
   height: auto;
   font-family: Charis SIL, serif;
-}
+}/* styles for menu cards */
 
 div.menu-item h3 {
   margin-bottom: 10px;
   font-size: 1.2rem;
-}
+}/* styles for menu title cards */
 
-/* menu titles styles*/
 .menu-card-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1.5rem;
-}
+}/* grid for menu cards */
 
 .m-card {
   background-color: #ffffff;
@@ -261,42 +246,40 @@ div.menu-item h3 {
   /* keeps the cards consistent in height */
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
-  /*play with this, makes things look more orderly aligned in menu items(photo, title, description)*/
-}
+  justify-content: space-around;/* helps align text and photo inside menu cards */
+}/* styles for menu cards */
 
 .m-card img {
-  margin: 0 auto;
-  /*center images */
+  margin: 0 auto;/*center images */
   width: 100px;
   padding: 0.4rem;
-}
+}/* styles for coffee photos in menu cards */
 
-/* styles for menu cards */
 .h2-style {
   margin-bottom: 1rem;
-}
-
+}/*used on reviews.html */
 /* extra space for "read our reviews" h2 on reviews page. */
+
 .order-box p,
 form {
   text-align: left;
   padding: 0.5rem;
-}
+}/* styles for the form on order page */
+
 .os-page {
   min-height:200px;
-}/*prevents footer from being huge */
+}/*prevents footer from being huge on order-submitted page */
+
 iframe {
   max-width: 100%;
   padding: 1rem;
-}
+}/* styles for location embed on index page */
 
-/* location embed on home page */
 img {
   max-width: 100%;
   height: auto;
-}
-/* keep images inside container element */
+}/* keep images inside container element */
+
 footer a,
 footer small {
   text-decoration: none;
@@ -304,19 +287,19 @@ footer small {
   color: white;
   margin: 0.2rem;
   padding: 0.1rem;
-}
+}/* footer styles */
 
 .socials {
   font-size: 150%;
   display: flex;
   justify-content: center;
   align-items:baseline;
-}
+}/* align footer to center */
 
 small {
   display: block;
   text-align: center;
-}
+}/* copyright symbol styles */
 
 .coffee-image {
   background-image:
@@ -326,9 +309,7 @@ small {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-}
-
-/* coffee bkg on about us page */
+}/* coffee image header on every page except index.html */
 
 /* desktop layout where cta order button breaks */
 @media(max-width:920px) {
@@ -340,7 +321,6 @@ small {
 /* Tablet Layout
 ------------------------------------*/
 @media (max-width: 799px) {
-
   /** code for tablet sizing etc **/
   main {
     padding: 1rem 1rem;
@@ -387,7 +367,7 @@ small {
   }
   .mm-header {
     width: 150px;/*make the mocha photo smaller */
-    margin-top:1rem;/*more space between mocha drink and ordernow button*/
+    margin-top:1rem;/*more space between mocha drink and order now button*/
   }
 
   div.menu-item {
@@ -417,7 +397,6 @@ small {
 /* Phone Layout
 ------------------------------------*/
 @media (max-width:400px) {
-
   /** code for phone sizing etc **/
   header img {
     width: 100px;
